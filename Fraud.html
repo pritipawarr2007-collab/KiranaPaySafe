@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fraud Simulator - Kirana Pay Safe</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h2>🚨 Kirana Pay Safe</h2>
+</header>
+
+<div class="container">
+
+    <h1>🚨 Fraud Simulator</h1>
+
+    <div class="card">
+
+        <h3>⚠️ Situation</h3>
+
+        <p>
+            A customer says:
+            <b>"I have paid ₹500. Here is the payment screenshot."</b>
+        </p>
+
+        <p><b>What should you do?</b></p>
+
+        <button class="backbtn" onclick="wrongAnswer()">
+            📱 Trust the screenshot and give the goods
+        </button>
+
+        <br><br>
+
+        <button class="backbtn" onclick="correctAnswer()">
+            🛡️ Check the payment in your Bank / UPI app
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <br>
+
+    <a href="index.html">
+        <button class="backbtn" type="button">
+            ⬅ Back to Home
+        </button>
+    </a>
+
+</div>
+
+<script>
+
+function correctAnswer() {
+
+    document.getElementById("result").innerHTML =
+    "<h2>✅ Correct!</h2>" +
+    "<p>Always verify the payment in your own Bank or UPI app before handing over the goods.</p>";
+
+}
+
+function wrongAnswer() {
+
+    document.getElementById("result").innerHTML =
+    "<h2>⚠️ Be Careful!</h2>" +
+    "<p>A screenshot can be fake or edited. Always verify the payment in your own Bank or UPI app.</p>";
+
+}
+
+</script>
+
+</body>
+</html>

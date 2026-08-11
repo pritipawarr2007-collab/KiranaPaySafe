@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirana Store Survey</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h2>📝 Kirana Store Survey</h2>
+</header>
+
+<div class="container">
+
+<form action="save.php" method="POST">
+
+<label>1. Name of the Kirana Store *</label>
+<input type="text" name="store_name" placeholder="Enter Kirana Store Name" required>
+<label>2. Owner's Name *</label>
+<input type="text" name="owner_name" placeholder="Enter Owner Name" required>
+<label>3. Location / Area *</label>
+<input type="text" name="location" placeholder="Enter Location" required>
+
+<label>4. How long has the store been operating? *</label>
+
+<select name="store_age" required>
+    <option value="">-- Select --</option>
+    <option>Less than 1 year</option>
+    <option>1 – 5 years</option>
+    <option>6 – 10 years</option>
+    <option>More than 10 years</option>
+</select>
+
+<label>5. Do you accept digital payments? *</label>
+
+<select name="digital_payment" required>
+    <option value="">-- Select --</option>
+    <option>Yes</option>
+    <option>No</option>
+</select>
+<label>6. Which digital payment methods do you accept? *</label>
+
+<input type="checkbox"> Google Pay <br>
+<input type="checkbox"> PhonePe <br>
+<input type="checkbox"> Paytm <br>
+<input type="checkbox"> BHIM UPI <br>
+<input type="checkbox"> Debit / Credit Card <br>
+<input type="checkbox"> Other
+
+<br><br>
+
+<label>7. What percentage of your customers pay digitally? *</label>
+
+<select name="customer_percentage" required>
+<option value="">-- Select --</option>
+<option>Less than 25%</option>
+<option>25% – 50%</option>
+<option>50% – 75%</option>
+<option>More than 75%</option>
+</select>
+
+<label>8. Why did you start accepting digital payments? *</label>
+<select name="payment_reason" required>
+<option value="">-- Select --</option>
+<option>Customer Demand</option>
+<option>Convenience</option>
+<option>Faster Transactions</option>
+<option>Government Promotion</option>
+<option>Other</option>
+</select>
+
+<label>9. Have you ever faced payment-related fraud or scams? *</label>
+
+<select name="fraud" required>
+<option value="">-- Select --</option>
+<option>Yes</option>
+<option>No</option>
+</select>
+
+<label>10. Do you verify payment confirmations before handing over goods? *</label>
+
+<select name="verify_payment"required>
+<option value="">-- Select --</option>
+<option>Always</option>
+<option>Sometimes</option>
+<option>Never</option>
+</select>
+
+<label>11. Are you aware of digital payment security practices? *</label>
+<select name="security_awareness" required>
+<option value="">-- Select --</option>
+<option>Yes</option>
+<option>No</option>
+</select>
+
+<label>12. Which security measures do you follow? *</label>
+
+<input type="checkbox"> Verify SMS <br>
+<input type="checkbox"> Check Bank App <br>
+<input type="checkbox"> QR Code Verification <br>
+<input type="checkbox"> OTP Awareness <br>
+<input type="checkbox"> Other
+
+<br><br>
+
+<label>13. How satisfied are you with digital payment services? *</label>
+
+<select name="satisfaction"required>
+<option value="">-- Select Rating --</option>
+<option>1 ⭐</option>
+<option>2 ⭐⭐</option>
+<option>3 ⭐⭐⭐</option>
+<option>4 ⭐⭐⭐⭐</option>
+<option>5 ⭐⭐⭐⭐⭐</option>
+</select>
+
+<label>14. What challenges do you face while accepting digital payments?</label>
+
+<textarea name="challenges" rows="4" placeholder="Write your answer"></textarea>
+
+<label>15. Any suggestions to improve digital payment security?</label>
+
+<textarea name="suggestions" rows="4" placeholder="Write your suggestions"></textarea>
+
+<br><br>
+
+<button type="submit" class="backbtn">
+Submit Survey
+</button>
+
+</form>
+
+<br>
+
+<a href="index.html">
+<button class="backbtn">
+⬅ Back to Home
+</button>
+</a>
+
+</div>
+
+</body>
+</html>

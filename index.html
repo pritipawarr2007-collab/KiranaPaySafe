@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirana Pay Safe</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+<div id="splashScreen">
+    <div class="splashContent">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h1>KIRANA PAY SAFE</h1>
+        <p>Safe Digital Payments for Every Kirana Store</p>
+        <div class="loading">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<p class="loading-text">Loading...</p>
+    </div>
+</div>
+<header>
+    <h2>🛡️ Kirana Pay Safe</h2>
+</header>
+
+<div class="container">
+
+    <h1>KIRANA PAY SAFE</h1>
+    <p>Safe Digital Payments for Every Kirana Store</p>
+
+    <div class="banner">
+    <i class="fa-solid fa-shield-halved big-banner-icon"></i>
+
+    <h3>Secure Digital Payments</h3>
+
+    <p>Safe & Secure Business for Every Kirana Store</p>
+</div>
+    <div class="grid">
+
+        <a href="payment.html">
+            <div class="card">
+                <i class="fa-solid fa-credit-card icon"></i>
+                <h3>Digital Payments</h3>
+            </div>
+        </a>
+
+        <a href="Common Fraud.html">
+            <div class="card">
+                <i class="fa-solid fa-triangle-exclamation icon"></i>
+                <h3>Common Frauds</h3>
+            </div>
+        </a>
+
+        <A href="Safety.html">
+            <div class="card">
+                <i class="fa-solid fa-shield-halved icon"></i>
+                <h3>Safety Tips</h3>
+                </div>
+            </a>
+
+        <a href="Emergency.html">
+            <div class="card">
+                <i class="fa-solid fa-phone icon"></i>
+                <h3>Emergency Help</h3>
+            </div>
+        </a>
+
+        <a href="quiz.html">
+            <div class="card">
+                <i class="fa-solid fa-brain icon"></i>
+                <h3>Safety quiz</h3>
+            </div>
+        </a>
+
+        <a href="verify.html">
+            <div class="card">
+                <i class="fa-solid fa-circle-check icon"></i>
+                <h3>Verify Payment</h3>
+            </div>
+        </a>
+
+    </div>
+<a href="About Project.html" class="about-card">
+    <i class="fa-solid fa-file-lines icon"></i>
+    <h3>About Project</h3>
+</a>
+</div>
+
+<script>
+    const splash = document.getElementById("splashScreen");
+
+    if (sessionStorage.getItem("splashShown")) {
+        splash.style.display = "none";
+    } else {
+        setTimeout(function() {
+            splash.style.display = "none";
+            sessionStorage.setItem("splashShown", "true");
+        }, 3000);
+    }
+</script>
+</body>
+</html>

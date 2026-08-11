@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Kirana Pay Safe</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4fbf5;
+
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+        }
+
+        .splash {
+            width: 100%;
+            max-width: 500px;
+            padding: 30px;
+        }
+
+        .logo {
+            width: 150px;
+            height: 150px;
+
+            margin: auto;
+            margin-bottom: 25px;
+
+            background: #e4f5e7;
+
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+
+            overflow: hidden;
+        }
+.logo i {
+    font-size: 75px;
+    color: #168329;
+}
+       
+        
+
+        h1 {
+            color: #176b27;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: #444;
+            margin-bottom: 35px;
+        }
+
+        .loading {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+
+            background: #168329;
+
+            border-radius: 50%;
+
+            animation: bounce 1.2s infinite;
+        }
+
+        .dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes bounce {
+
+            0%, 100% {
+                transform: translateY(0);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: translateY(-10px);
+                opacity: 1;
+            }
+        }
+
+        .store-text {
+            margin-top: 35px;
+            color: #666;
+            font-size: 14px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="splash">
+
+        <div class="logo">
+            <i class="fa-solid fa-shield-halved"></i>
+        </div>
+
+        <h1>KIRANA PAY SAFE</h1>
+
+        <p class="tagline">
+            Safe Digital Payments for Every Kirana Store
+        </p>
+
+        <div class="loading">
+
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+        </div>
+
+        <p class="store-text">
+            Secure • Smart • Safe Payments
+        </p>
+
+    </div>
+
+    <script>
+
+        setTimeout(function() {
+
+            window.location.href = "index.html";
+
+        }, 3000);
+
+    </script>
+
+</body>
+
+</html>

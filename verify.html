@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Verify Payment - Kirana Pay Safe</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h2>🛡️ Kirana Pay Safe</h2>
+</header>
+
+<div class="container">
+
+    <h1>🛡️ Verify Payment</h1>
+
+    <div class="card">
+        <h3>Before handing over the goods</h3>
+
+        <p>Follow these steps to verify the customer's payment.</p>
+
+        <label>
+            <input type="checkbox" id="step1">
+            Check the payment in your Bank / UPI app
+        </label>
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="step2">
+            Check that the received amount is correct
+        </label>
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="step3">
+            Verify the transaction status is successful
+        </label>
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="step4">
+            Do not rely only on a payment screenshot
+        </label>
+
+        <br><br>
+
+        <button onclick="verifyPayment()" class="backbtn">
+            🔍 Verify Payment
+        </button>
+
+        <div id="result"></div>
+    </div>
+
+    <br>
+
+    <a href="index.html">
+        <button class="backbtn" type="button">
+            ⬅ Back to Home
+        </button>
+    </a>
+
+</div>
+
+<script>
+
+function verifyPayment() {
+
+    let step1 = document.getElementById("step1").checked;
+    let step2 = document.getElementById("step2").checked;
+    let step3 = document.getElementById("step3").checked;
+    let step4 = document.getElementById("step4").checked;
+
+    let result = document.getElementById("result");
+
+    if (step1 && step2 && step3 && step4) {
+
+        result.innerHTML =
+        "<h2>✅ Payment Verified</h2>" +
+        "<p>All safety checks are completed. You can proceed.</p>";
+
+    } else {
+
+        result.innerHTML =
+        "<h2>⚠️ Payment Not Verified</h2>" +
+        "<p>Complete all verification steps before handing over the goods.</p>";
+
+    }
+}
+
+</script>
+
+</body>
+</html>
